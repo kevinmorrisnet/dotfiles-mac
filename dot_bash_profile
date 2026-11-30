@@ -77,14 +77,14 @@ alias k='kubectl'
 alias kgp='kubectl get pods'
 alias kga='kubectl get all'
 
+#Flux
+alias fgk='flux get kustomizations'
+alias frk='flux reconcile kustomizations'
+
 #cluster
 alias ctp='ssh ubuntu-control-plane'
 alias wn1='ssh ubuntu-worker-node01'
 alias wn2='ssh ubuntu-worker-node02'
-
-#Flux
-alias fgk='flux get kustomizations'
-alias frk='flux reconcile kustomizations'
 
 # Git
 alias gaa="git add ."
@@ -123,3 +123,7 @@ source <(kubectl completion bash)
 
 # Created by `pipx` on 2026-03-01 23:23:52
 export PATH="$PATH:/Users/kevin/.local/bin"
+
+# Added by OrbStack: command-line tools and integration
+# This won't be added again if you remove it.
+source ~/.orbstack/shell/init.bash 2>/dev/null || :
