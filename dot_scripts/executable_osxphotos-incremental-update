@@ -1,7 +1,10 @@
 #!/bin/bash
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
 osxphotos export /Volumes/photos \
+  --library "/Volumes/PhotosLibrary/Photos Library.photoslibrary" \
   --directory "{folder_album,{created.year}}" \
   --exportdb ~/.osxphotos/photos_mac_export.db \
   --update \
   --cleanup \
+  --keep "#recycle" \
   --verbose
