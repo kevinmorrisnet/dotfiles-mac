@@ -79,8 +79,12 @@ alias glg="git log"
 ### Homebrew (Apple Silicon)
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
-#bindkey
-bindkey -e
+#bindkey for vi mode
+bindkey -v
+
+#bindkey for history search forward and backward
+bindkey '^R' history-incremental-search-backwar`d
+bindkey '^S' history-incremental-search-forward
 
 # Completion (zsh)
 autoload -Uz compinit && compinit
