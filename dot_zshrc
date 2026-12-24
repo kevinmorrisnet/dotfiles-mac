@@ -87,5 +87,9 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 source <(kubectl completion zsh)
 compdef k=kubectl
 
+# cilium completion
+source <(cilium completion zsh)
+source <(hubble completion zsh)
+
 # Created by `pipx` on 2026-03-01 23:23:52
 export PATH="$PATH:/Users/kevin/.local/bin"
