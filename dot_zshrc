@@ -99,6 +99,10 @@ bindkey '^?' backward-delete-char
 bindkey '^[[3~' delete-char
 bindkey -M vicmd '^[[3~' delete-char
 
+# Option+Left / Option+Right move by word
+bindkey '^[b' backward-word
+bindkey '^[f' forward-word
+
 #bindkey for history search forward and backward
 bindkey '^R' history-incremental-search-backward
 bindkey '^S' history-incremental-search-forward
