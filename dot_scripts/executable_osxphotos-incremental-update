@@ -1,5 +1,8 @@
 #!/bin/bash
 export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
+
+osascript -e 'mount volume "smb://kevin@192.168.1.50/photos"'
+
 osxphotos export /Volumes/photos \
   --library "/Volumes/PhotosLibrary/Photos Library.photoslibrary" \
   --directory "{folder_album,{created.year}}" \

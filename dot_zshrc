@@ -27,6 +27,13 @@ export LAB="$HOME/Devops/Repos/github/learning-lab"
 #XDG
 export XDG_CONFIG_HOME=${XDG_CONFIG_HOME:-$HOME/.config}
 
+# age key location for sops
+export SOPS_AGE_KEY_FILE="$HOME/.config/age/keys.txt"
+
+# keep 10,000 lines of history
+HISTSIZE=10000
+SAVEHIST=10000
+
 # Aliases
 
 # ls
@@ -55,6 +62,9 @@ alias lab='cd $LAB'
 alias k='kubectl'
 alias kgp='kubectl get pods'
 alias kga='kubectl get all'
+alias kgn='kubectl get nodes'
+alias kgc='kubectl config get-contexts'
+alias ksc='kubectl config set-context --current --namespace'
 
 #Flux
 alias fgk='flux get kustomizations'
@@ -104,6 +114,12 @@ compdef k=kubectl
 # cilium completion
 source <(cilium completion zsh)
 source <(hubble completion zsh)
+
+# helm completion
+source <(helm completion zsh)
+
+# flux completion
+source <(flux completion zsh)
 
 # Created by `pipx` on 2026-03-01 23:23:52
 export PATH="$PATH:/Users/kevin/.local/bin"
