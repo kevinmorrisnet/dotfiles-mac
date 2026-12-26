@@ -75,6 +75,7 @@ alias ctp='ssh ubuntu-control-plane'
 alias wn1='ssh ubuntu-worker-node01'
 alias wn2='ssh ubuntu-worker-node02'
 alias u7050='ssh ubuntu-7050-wifi'
+alias nas='ssh nas'
 
 # Git
 alias gaa="git add ."
