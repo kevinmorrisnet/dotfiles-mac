@@ -80,10 +80,11 @@ alias glg="git log"
 ### Homebrew (Apple Silicon)
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+#ixon
+stty -ixon
+
 #bindkey for vi mode
 bindkey -v
-bindkey '^R' history-incremental-search-backward
-bindkey '^S' history-incremental-search-forward
 bindkey '^?' backward-delete-char
 bindkey '^[[3~' delete-char
 bindkey -M vicmd '^[[3~' delete-char
