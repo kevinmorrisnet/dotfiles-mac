@@ -64,6 +64,7 @@ alias frk='flux reconcile kustomizations'
 alias ctp='ssh ubuntu-control-plane'
 alias wn1='ssh ubuntu-worker-node01'
 alias wn2='ssh ubuntu-worker-node02'
+alias u7050='ssh ubuntu-7050-wifi'
 
 # Git
 alias gaa="git add ."
@@ -81,6 +82,11 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 #bindkey for vi mode
 bindkey -v
+bindkey '^R' history-incremental-search-backward
+bindkey '^S' history-incremental-search-forward
+bindkey '^?' backward-delete-char
+bindkey '^[[3~' delete-char
+bindkey -M vicmd '^[[3~' delete-char
 
 #bindkey for history search forward and backward
 bindkey '^R' history-incremental-search-backward
