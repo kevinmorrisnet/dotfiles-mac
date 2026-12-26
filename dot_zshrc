@@ -16,13 +16,13 @@ export VISUAL="nvim"
 export EDITOR="nvim"
 
 #directories
-export DEV="$HOME/Devops"
-export REPOS="$HOME/Devops/Repos"
+export DEV="$HOME/DevOps"
+export REPOS="$HOME/DevOps/Repos"
 export BLOG="$HOME/DevOps/Repos/github/blog"
 export HOMELAB="$HOME/DevOps/Repos/github/homelab"
-export GITHUB="$HOME/Devops/Repos/github"
+export GITHUB="$HOME/DevOps/Repos/github"
 export SECONDBRAIN="$HOME/Obsidian/second-brain"
-export LAB="$HOME/Devops/Repos/github/learning-lab"
+export LAB="$HOME/DevOps/Repos/github/learning-lab"
 
 #XDG
 export XDG_CONFIG_HOME=${XDG_CONFIG_HOME:-$HOME/.config}
@@ -68,7 +68,7 @@ alias ksc='kubectl config set-context --current --namespace'
 
 #Flux
 alias fgk='flux get kustomizations'
-alias frk='flux reconcile kustomizations'
+alias frk='flux reconcile kustomization'
 
 #cluster
 alias ctp='ssh ubuntu-control-plane'
