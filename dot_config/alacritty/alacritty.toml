@@ -20,7 +20,7 @@ family = "UbuntuMono Nerd Font"
 [window]
 decorations = "Full"
 position = { x = 10, y = 10 } # (has no effect on Wayland)
-dimensions = { columns = 120, lines = 80 }
+dimensions = { columns = 120, lines = 60 }
 # opacity = 1.0
 # blur = true
 
